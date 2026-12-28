@@ -18,11 +18,11 @@ export const projects = [
   {
     id: 'smarttrack-rfid',
     title: 'SmartTrack - IoT-Based RFID Asset Management System',
-    year: 'Nov 2026 - Present',
+    year: 'Nov 2026 - Dec 2026',
     description: 'An integrated IoT asset management system combining RFID-based asset identification, ESP32 firmware and a MERN-stack dashboard for asset monitoring and transaction management.',
     technologies: ['ESP32', 'RC522 RFID', 'C++', 'PlatformIO', 'EasyEDA', 'React', 'Node.js', 'MongoDB'],
     category: 'Embedded Systems & IoT',
-    featured: false,
+    featured: true,
     url: `${GITHUB}/SmartTrack_IoT_Based_RFID_Asset_Management_System`,
     demoUrl: '',
     screenshots: [
@@ -33,7 +33,7 @@ export const projects = [
   {
     id: 'employee-leave-management',
     title: 'Employee Leave Management System',
-    year: 'Oct 2026 - Present',
+    year: 'Oct 2026 - Oct 2026',
     description: 'Low-code application for employee leave requests, manager approvals, withdrawals and status tracking.',
     technologies: ['Power Apps', 'Power Fx', 'Excel Online', 'OneDrive'],
     category: 'Power Platform',
@@ -50,7 +50,7 @@ export const projects = [
   {
     id: 'transitlk',
     title: 'TransitLK - Public Transport Management Platform',
-    year: 'Jul 2026 - Present',
+    year: 'Jul 2026 - Oct 2026',
     description: 'Developed Lost & Found and Authority Officer modules with authentication, role-based authorization, incident management and image-supported community posts.',
     technologies: ['React Native', 'TypeScript', 'Node.js', 'Express', 'MongoDB'],
     category: 'Software Engineering',
@@ -58,16 +58,16 @@ export const projects = [
     url: `${GITHUB}/TransitLK_Mobile_App`,
     demoUrl: '',
     screenshots: [
+      'projects/transitlk/Lost-Found-Community.png',
       'projects/transitlk/Authority-Officer-Dashboard.png',
       'projects/transitlk/Authority-Officer-Web-Portal.png',
-      'projects/transitlk/Authority-Officer-Incident-Management.png',
-      'projects/transitlk/Lost-Found-Community.png'
+      'projects/transitlk/Authority-Officer-Incident-Management.png'
     ]
   },
   {
     id: 'findit',
     title: 'FindIt - Lost & Found Community App',
-    year: 'Sep 2026',
+    year: 'Sep 2026 - Sep 2026',
     description: 'Mobile community application for lost and found item posts and interaction.',
     technologies: ['React Native', 'TypeScript', 'Node.js', 'MongoDB'],
     category: 'Software Engineering',
@@ -84,11 +84,11 @@ export const projects = [
   {
     id: 'powerbi-dashboard',
     title: 'Industrial Machine Performance & OEE Dashboard',
-    year: 'Sep 2026',
+    year: 'Sep 2026 - Sep 2026',
     description: 'Interactive Power BI dashboard using an Excel dataset to analyse OEE, production efficiency, downtime and defect rates with DAX and Power Query.',
     technologies: ['Power BI', 'DAX', 'Power Query', 'Excel'],
     category: 'Data Analytics',
-    featured: true,
+    featured: false,
     url: `${GITHUB}/PowerBI_Machine_Performance_Dashboard`,
     demoUrl: '',
     screenshots: [
@@ -98,11 +98,11 @@ export const projects = [
   {
     id: 'maze-solving-robot',
     title: 'Maze Solving Robot - ROBOFEST',
-    year: '2026,2023',
+    year: 'Aug 2026 - Sep 2026, 2023',
     description: 'An Arduino Uno-based autonomous maze-solving robot using ultrasonic sensors and a wall-following algorithm, built for the ROBOFEST competition.',
     technologies: ['Arduino Uno', 'Ultrasonic Sensors', 'Robotics'],
     category: 'Engineering & Design',
-    featured: false,
+    featured: true,
     url: `${GITHUB}/Maze_Solving_Robot_Arduino`,
     demoUrl: '',
     screenshots: [
@@ -136,9 +136,9 @@ export const projects = [
     url: `${GITHUB}/Smart-Campus-Operations-Hub`,
     demoUrl: '',
     screenshots: [
-      'projects/smart-campus/Admin Dashboard.png',
       'projects/smart-campus/Asset Management.png',
       'projects/smart-campus/User Management.png',
+      'projects/smart-campus/Admin Dashboard.png',
       'projects/smart-campus/Login Page.png'
     ]
   },
@@ -186,8 +186,8 @@ export const projects = [
   },
   {
     id: 'textile-management',
-    title: 'LoomLedger — Textile Management System',
-    year: 'Feb 2024 – Jun 2024',
+    title: 'LoomLedger - Textile Management System',
+    year: 'Feb 2024 - Jun 2024',
     description: 'A full-stack MERN textile management system featuring employee management, payroll processing, inventory tracking, production workflows and role-based access control.',
     technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'REST APIs'],
     category: 'Software Engineering',
