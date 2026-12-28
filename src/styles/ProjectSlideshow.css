@@ -1,0 +1,233 @@
+/* Project screenshot slideshow */
+
+.project-slideshow {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.slide-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Navigation arrows */
+
+.slide-arrow,
+.slide-expand,
+.modal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: rgba(8, 15, 28, 0.9);
+  color: var(--accent);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.slide-arrow:hover,
+.slide-expand:hover,
+.modal-close:hover {
+  background: var(--surface);
+  border-color: var(--accent);
+}
+
+.slide-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.slide-prev {
+  left: 8px;
+}
+
+.slide-next {
+  right: 8px;
+}
+
+/* Expand button */
+
+.slide-expand {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+/* Screenshot counter */
+
+.slide-counter {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  padding: 3px 7px;
+  border-radius: 3px;
+  background: rgba(8, 15, 28, 0.9);
+  color: var(--accent);
+  font: 400 0.65rem var(--mono);
+}
+
+/* Slideshow indicators */
+
+.slide-dots {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background: rgba(8, 15, 28, 0.8);
+}
+
+.slide-dot {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: none;
+  background: transparent;
+}
+
+.slide-dot::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--muted);
+  opacity: 0.6;
+}
+
+.slide-dot.active::before {
+  background: var(--accent);
+  opacity: 1;
+}
+
+/* Fullscreen screenshot preview */
+
+.screenshot-modal {
+  width: min(1100px, 94vw);
+  max-height: 94dvh;
+  padding: 16px;
+  overflow: auto;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.screenshot-modal::backdrop {
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(5px);
+}
+
+.screenshot-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+  font: 500 0.85rem var(--mono);
+  color: var(--accent);
+}
+
+.modal-close {
+  flex-shrink: 0;
+}
+
+.screenshot-modal-body {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.screenshot-modal-body img {
+  display: block;
+  width: 100%;
+  max-height: 75dvh;
+  object-fit: contain;
+}
+
+.screenshot-modal-footer {
+  padding-top: 12px;
+  text-align: center;
+  font: 400 0.75rem var(--mono);
+  color: var(--muted);
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 470px) {
+  .slide-arrow,
+  .slide-expand {
+    width: 30px;
+    height: 30px;
+    font-size: 1rem;
+  }
+
+  .screenshot-modal {
+    width: 96vw;
+    padding: 10px;
+  }
+
+  .screenshot-modal-header {
+    font-size: 0.72rem;
+  }
+}
+/* Project repository and live demo links */
+
+.project-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.project-actions .project-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 12px;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: #0b1626;
+  color: var(--accent);
+  font: 500 0.72rem var(--mono);
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.project-actions .project-link:hover {
+  background: #16374b;
+  border-color: var(--accent);
+  color: var(--hover);
+}
+
+.project-actions .project-link svg {
+  flex-shrink: 0;
+  font-size: 0.9rem;
+}
