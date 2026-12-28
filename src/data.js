@@ -179,7 +179,7 @@ export const projects = [
     description: 'Final year project: An ESP32-based smart airbag jacket with real-time crash detection algorithms and automated CO2 deployment to protect motorcyclists on impact.',
     technologies: ['ESP32', 'Arduino IDE', 'Sensors', 'IoT'],
     category: 'Embedded Systems & IoT',
-    featured: true,
+    featured: false,
     url: '',
     demoUrl: '',
     screenshots: []
