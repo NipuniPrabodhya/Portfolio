@@ -16,6 +16,21 @@ export const projects = [
     ]
   },
   {
+  id: 'wishtree',
+  title: 'WishTree - Personalized Gift Platform',
+  year: 'Dec 2026 - Dec 2026',
+  description: 'A full-stack personalized gift platform featuring a customer-facing gift browsing interface, an administrative dashboard for gift management, RESTful APIs and a responsive user experience.',
+  technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'REST APIs'],
+  category: 'Software Engineering',
+  featured: false,
+  url: ``,
+  demoUrl: '',
+  screenshots: [
+    'projects/wishtree/home.png',
+    'projects/wishtree/admin-dashboard.png'
+  ]
+},
+  {
     id: 'smarttrack-rfid',
     title: 'SmartTrack - IoT-Based RFID Asset Management System',
     year: 'Nov 2026 - Dec 2026',
